@@ -1,0 +1,30 @@
+# Python 虚拟环境
+.venv/
+venv/
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# 环境变量和密钥，不打进镜像
+.env
+.env.*
+!.env.example
+
+# 版本控制和编辑器配置
+.git/
+.gitignore
+.idea/
+.vscode/
+
+# Docker 自身文件
+Dockerfile
+.dockerignore
+
+# 文档和日志
+README.md
+*.log
